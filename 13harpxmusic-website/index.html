@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>13HARPXMUSIC | Producer, Audio Engineer & Sound Designer</title>
+    <meta
+      name="description"
+      content="13HARPXMUSIC is a versatile professional music producer, audio engineer, and sound designer crafting industry-quality records across every genre."
+    />
+    <meta name="theme-color" content="#0A0A0A" />
+    <meta property="og:title" content="13HARPXMUSIC" />
+    <meta
+      property="og:description"
+      content="Creating every genre. Crafting every emotion. Beat production, vocal engineering, mixing, mastering, and custom sound design."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/gallery-daw-station.jpg" />
+    <link rel="preload" href="assets/gallery-daw-station.jpg" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader" aria-hidden="true">
+      <img class="loader-logo" src="assets/logo-13harpxmusic.png" alt="" />
+      <div class="loader-mark">13HARPXMUSIC</div>
+      <div class="loader-bars">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <canvas class="particle-canvas" id="particleCanvas" aria-hidden="true"></canvas>
+
+    <aside class="social-rail" aria-label="Social media">
+      <a href="https://www.instagram.com/13harpxmusic?igsh=NnF3bWo3M2wwNWli" aria-label="Instagram"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17" cy="7" r="1"></circle></svg></a>
+      <a href="https://www.tiktok.com/@13harpxmusic?_r=1&_t=ZS-968Q9ELNWQm" aria-label="TikTok"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.4a4.1 4.1 0 1 1-3.5-4.1"></path><path d="M14 4c1.1 3.2 3 5 6 5"></path></svg></a>
+      <a href="https://soundcloud.com/13harpxmusic" aria-label="SoundCloud"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15.5h2"></path><path d="M7 13.5v4"></path><path d="M10 10.5v7"></path><path d="M13 8.5v9"></path><path d="M13 17.5h6a3 3 0 0 0 0-6 5.5 5.5 0 0 0-10-2"></path></svg></a>
+      <a href="https://youtube.com/@13harpxmusic?si=QoRQM08M5pbrubLG" aria-label="YouTube"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4"></rect><path d="m10 9 6 3-6 3z"></path></svg></a>
+    </aside>
+
+    <header class="site-header">
+      <a class="brand" href="#hero" aria-label="13HARPXMUSIC home">
+        <img class="brand-logo" src="assets/logo-13harpxmusic.png" alt="" />
+        <span>HARPXMUSIC</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#genres">Genres</a>
+        <a href="#music">Music</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Booking</a>
+        <a href="#portfolio">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-content">
+          <img class="hero-logo" src="assets/logo-13harpxmusic.png" alt="13HARPXMUSIC original trademark logo" />
+          <p class="eyebrow">Global Producer Brand</p>
+          <h1 class="logo-title glitch" data-text="13HARPXMUSIC">13HARPXMUSIC</h1>
+          <p class="subtitle">Producer <span></span> Audio Engineer <span></span> Sound Designer</p>
+          <p class="rotator">
+            <span id="rotatingText">Creating Every Genre. Crafting Every Emotion.</span>
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="btn primary" href="#music">Listen Now</a>
+            <a class="btn secondary" href="#booking">Book a Session</a>
+            <a class="btn ghost" href="mailto:13harpxmusic@gmail.com">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-visualizer" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-kicker">The Vision</div>
+        <div class="split">
+          <div>
+            <h2>Music production built for emotion, impact, and global range.</h2>
+          </div>
+          <div class="copy-stack">
+            <p>
+              13HARPXMUSIC is a professional producer, audio engineer, and sound designer shaping records across
+              Hip-Hop, Trap, Drill, R&B, Pop, EDM, Afrobeat, Punjabi, Lo-fi, House, Cinematic, Rock, and Experimental
+              worlds.
+            </p>
+            <p>
+              From beat production and custom instrumentals to vocal engineering, mixing, mastering, sound design,
+              and song arrangement, every session is built around the artist's identity. The goal is simple: unique,
+              industry-quality music that feels expensive, human, and unforgettable.
+            </p>
+            <p>
+              Working with artists worldwide, 13HARPXMUSIC helps turn raw ideas into polished releases with the
+              detail of a studio technician and the instinct of a genre-fluid creator.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section genres" id="genres">
+        <div class="section-heading">
+          <span class="section-kicker">Genre Engine</span>
+          <h2>Every genre. Every atmosphere. One signature standard.</h2>
+        </div>
+        <div class="genre-grid" id="genreGrid"></div>
+      </section>
+
+      <section class="section music" id="music">
+        <div class="section-heading">
+          <span class="section-kicker">Stream the Sound</span>
+          <h2>Featured sonic worlds from 13HARPXMUSIC.</h2>
+        </div>
+        <div class="music-layout">
+          <div class="player-panel">
+            <div class="panel-top">
+              <span>@13HARPXMUSIC</span>
+              <span>SoundCloud</span>
+            </div>
+            <iframe
+              id="soundcloudPlayer"
+              title="13HARPXMUSIC SoundCloud player"
+              loading="lazy"
+              allow="autoplay"
+              src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/13harpxmusic/elevate-beat&color=%2300bfff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
+            ></iframe>
+            <div class="soundcloud-list" id="soundcloudList" aria-label="SoundCloud selections"></div>
+          </div>
+          <div class="track-carousel" aria-label="Featured tracks">
+            <button class="carousel-btn prev" type="button" aria-label="Previous track">&lt;</button>
+            <div id="trackCards"></div>
+            <button class="carousel-btn next" type="button" aria-label="Next track">&gt;</button>
+            <div class="visualizer-ring" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="section-heading">
+          <span class="section-kicker">Premium Services</span>
+          <h2>Production support from idea to final master.</h2>
+        </div>
+        <div class="service-grid">
+          <article><h3>Beat Production</h3><p>Custom, release-ready compositions with identity and movement.</p></article>
+          <article><h3>Mixing & Mastering</h3><p>Depth, punch, clarity, loudness, and translation across systems.</p></article>
+          <article><h3>Vocal Tuning</h3><p>Clean, emotional vocal polish from natural correction to stylized effects.</p></article>
+          <article><h3>Custom Instrumentals</h3><p>Original beats shaped around your tone, story, and market lane.</p></article>
+          <article><h3>Sound Design</h3><p>Signature textures, transitions, risers, basses, and cinematic ear candy.</p></article>
+          <article><h3>Song Arrangement</h3><p>Hooks, drops, sections, tension, and pacing that keep listeners locked in.</p></article>
+          <article><h3>All-Genre Production</h3><p>Hip-Hop to House, Punjabi to Pop, Rock to Experimental, handled with care.</p></article>
+          <article><h3>Cover Art Direction</h3><p>Visual identity guidance that aligns the release, rollout, and sound.</p></article>
+        </div>
+      </section>
+
+      <section class="section booking" id="booking">
+        <div class="section-heading">
+          <span class="section-kicker">Book the Sound</span>
+          <h2>Choose the lane. Start the session.</h2>
+        </div>
+        <div class="booking-layout">
+          <article class="booking-card featured">
+            <span class="booking-tag">Most Popular</span>
+            <h3>Full Production</h3>
+            <p>Custom beat, arrangement, vocal direction, mix polish, and release-ready bounce.</p>
+            <ul>
+              <li>Original instrumental</li>
+              <li>Song structure and arrangement</li>
+              <li>Vocal engineering guidance</li>
+              <li>Mix-ready session delivery</li>
+            </ul>
+            <a class="btn primary" href="#contact">Request Full Production</a>
+          </article>
+          <article class="booking-card">
+            <span class="booking-tag">Artists</span>
+            <h3>Beat / Instrumental</h3>
+            <p>Genre-fluid custom beats built around your voice, references, and release goal.</p>
+            <ul>
+              <li>Hip-Hop, Trap, Drill, R&B, Pop and more</li>
+              <li>Custom vibe matching</li>
+              <li>Tracked stems available</li>
+            </ul>
+            <a class="btn ghost" href="#contact">Book Instrumental</a>
+          </article>
+          <article class="booking-card">
+            <span class="booking-tag">Mix Room</span>
+            <h3>Mixing & Mastering</h3>
+            <p>Clean vocal blend, punch, depth, stereo width, and competitive final loudness.</p>
+            <ul>
+              <li>Vocal cleanup and effects</li>
+              <li>Streaming-ready master</li>
+              <li>Revision-focused workflow</li>
+            </ul>
+            <a class="btn ghost" href="#contact">Book Mix</a>
+          </article>
+          <article class="booking-card">
+            <span class="booking-tag">Fast Turnaround</span>
+            <h3>Vocal Engineering</h3>
+            <p>Tuning, timing, vocal chain, ad-libs, stacks, ambience, and creative vocal texture.</p>
+            <ul>
+              <li>Natural or stylized tuning</li>
+              <li>Lead, doubles, harmonies, ad-libs</li>
+              <li>Session cleanup and bounce</li>
+            </ul>
+            <a class="btn ghost" href="#contact">Book Vocals</a>
+          </article>
+        </div>
+        <div class="booking-note">
+          <strong>How booking works</strong>
+          <span>Send the genre, reference songs, deadline, budget range, and what stage the song is in. You will get a direct reply by email or Instagram DM.</span>
+        </div>
+      </section>
+
+      <section class="section portfolio" id="portfolio">
+        <div class="section-heading">
+          <span class="section-kicker">Behind the Sound</span>
+          <h2>Studio moments, visual language, and release worlds.</h2>
+        </div>
+        <div class="masonry" id="galleryGrid"></div>
+      </section>
+
+      <section class="section testimonials" id="testimonials">
+        <div class="section-heading">
+          <span class="section-kicker">Artist Signals</span>
+          <h2>Trusted by artists who care about the feeling.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article>
+            <div class="testimonial-person">
+              <img src="assets/testimonial-addis-music.jpeg" alt="Addis Music" loading="lazy" />
+              <div>
+                <strong>Addis Music</strong>
+                <span>Artist / Client</span>
+              </div>
+            </div>
+            <p>"Working with 13HarpxMusic was an amazing experience. Professional quality, creative vision, and fast delivery. The final result exceeded expectations and brought my ideas to life perfectly. Highly recommended for anyone looking for unique and industry-level work."</p>
+          </article>
+          <article>
+            <div class="testimonial-person">
+              <span class="testimonial-avatar rotated">
+                <img src="assets/testimonial-atr-one-music.jpeg" alt="ATR One Music" loading="lazy" />
+              </span>
+              <div>
+                <strong>ATR One Music</strong>
+                <span>Artist / Client</span>
+              </div>
+            </div>
+            <p>"13HarpxMusic delivered exactly what I was looking for. Clean sound, creative production, and excellent communication throughout the project. Definitely one of the best experiences I've had working with an artist."</p>
+          </article>
+          <article>
+            <div class="testimonial-person">
+              <img src="assets/testimonial-raghav-music.png" alt="Raghav Music" loading="lazy" />
+              <div>
+                <strong>Raghav Music</strong>
+                <span>Artist / Client</span>
+              </div>
+            </div>
+            <p>"The quality and attention to detail were outstanding. 13HarpxMusic understands the vision and turns ideas into professional results. I'll definitely be working together again."</p>
+          </article>
+          <article>
+            <div class="testimonial-person">
+              <img src="assets/testimonial-dj-stanley.png" alt="DJ Stanley" loading="lazy" />
+              <div>
+                <strong>DJ Stanley</strong>
+                <span>DJ / Client</span>
+              </div>
+            </div>
+            <p>"Fast delivery, unique style, and professional work ethic. The project came out even better than expected. Highly recommended for serious artists and creators."</p>
+          </article>
+          <article>
+            <div class="testimonial-person">
+              <img src="assets/testimonial-sudhakar-sharma.jpeg" alt="Sudhakar Sharma" loading="lazy" />
+              <div>
+                <strong>Sudhakar Sharma</strong>
+                <span>Artist / Client</span>
+              </div>
+            </div>
+            <p>"13HarpxMusic brings real talent and creativity to every project. Smooth process, amazing final product, and top-tier professionalism from start to finish."</p>
+          </article>
+          <article>
+            <div class="testimonial-person">
+              <img src="assets/testimonial-aarav-gupta.jpeg" alt="Aarav Gupta" loading="lazy" />
+              <div>
+                <strong>Aarav Gupta</strong>
+                <span>Artist / Client</span>
+              </div>
+            </div>
+            <p>"Exceptional quality and a strong creative vision. The sound, vibe, and overall production were exactly what I needed. Truly impressive work."</p>
+          </article>
+          <article>
+            <div class="testimonial-person">
+              <img src="assets/testimonial-baath.jpeg" alt="Baath" loading="lazy" />
+              <div>
+                <strong>Baath</strong>
+                <span>Artist / Client</span>
+              </div>
+            </div>
+            <p>"From the first conversation to the final delivery, everything was handled professionally. 13HarpxMusic knows how to create music that stands out and connects with listeners."</p>
+          </article>
+          <article>
+            <div class="testimonial-person">
+              <img src="assets/testimonial-narender.png" alt="Narender" loading="lazy" />
+              <div>
+                <strong>Narender</strong>
+                <span>Artist / Client</span>
+              </div>
+            </div>
+            <p>"13HarpxMusic turned my rough idea into a masterpiece. Super talented, easy to work with, and always focused on delivering the best possible result."</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section social" id="social">
+        <div class="section-heading">
+          <span class="section-kicker">Follow the Vision.</span>
+          <h2>Stream the Sound. Join the 13HARPXMUSIC Universe.</h2>
+        </div>
+        <div class="social-hub">
+          <a href="https://www.instagram.com/13harpxmusic?igsh=NnF3bWo3M2wwNWli"><svg class="social-icon large" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17" cy="7" r="1"></circle></svg><span>Instagram</span><strong>@13HARPXMUSIC</strong></a>
+          <a href="https://www.tiktok.com/@13harpxmusic?_r=1&_t=ZS-968Q9ELNWQm"><svg class="social-icon large" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.4a4.1 4.1 0 1 1-3.5-4.1"></path><path d="M14 4c1.1 3.2 3 5 6 5"></path></svg><span>TikTok</span><strong>@13HARPXMUSIC</strong></a>
+          <a href="https://www.facebook.com/share/1B236LkdfV/?mibextid=wwXIfr"><svg class="social-icon large" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 8h-2a2 2 0 0 0-2 2v2H8v4h3v5h4v-5h3l1-4h-4v-1a1 1 0 0 1 1-1h3V6h-4z"></path></svg><span>Facebook</span><strong>@13HARPXMUSIC</strong></a>
+          <a href="https://snapchat.com/t/VbkNJmmK"><svg class="social-icon large" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 0 5 2.2 5 5.8v2.4c0 1.6 1.7 2.4 3 2.7-.7 1.2-1.8 1.8-3.2 2 .2 1.1.7 1.8 1.4 2.5-1.7.2-3.1 0-4.2-.7-.7.6-1.3.9-2 .9s-1.3-.3-2-.9c-1.1.7-2.5.9-4.2.7.7-.7 1.2-1.4 1.4-2.5-1.4-.2-2.5-.8-3.2-2 1.3-.3 3-1.1 3-2.7V8.8C7 5.2 9 3 12 3z"></path></svg><span>Snapchat</span><strong>@13HARPXMUSIC</strong></a>
+          <a href="https://soundcloud.com/13harpxmusic"><svg class="social-icon large" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15.5h2"></path><path d="M7 13.5v4"></path><path d="M10 10.5v7"></path><path d="M13 8.5v9"></path><path d="M13 17.5h6a3 3 0 0 0 0-6 5.5 5.5 0 0 0-10-2"></path></svg><span>SoundCloud</span><strong>@13HARPXMUSIC</strong></a>
+          <a href="https://youtube.com/@13harpxmusic?si=QoRQM08M5pbrubLG"><svg class="social-icon large" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4"></rect><path d="m10 9 6 3-6 3z"></path></svg><span>YouTube</span><strong>@13HARPXMUSIC</strong></a>
+        </div>
+        <div class="feed-preview">
+          <article><span>Instagram Feed</span><p>Studio clips, release visuals, mix room moments.</p></article>
+          <article><span>TikTok Preview</span><p>Beat breakdowns, before-and-after vocals, production challenges.</p></article>
+          <article><span>YouTube Showcase</span><p>Visualizers, session recaps, official producer reels.</p></article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-shell">
+          <div>
+            <span class="section-kicker">Book the Session</span>
+            <h2>Let's Create Something Legendary.</h2>
+            <p>
+              Send a booking inquiry for beats, mixing, mastering, vocal engineering, custom sound design, or a full
+              record build.
+            </p>
+            <a class="dm-btn" href="https://www.instagram.com/13harpxmusic?igsh=NnF3bWo3M2wwNWli">Instagram DM @13HARPXMUSIC</a>
+            <a class="email-link" href="mailto:13harpxmusic@gmail.com">13harpxmusic@gmail.com</a>
+          </div>
+          <form class="contact-form" action="mailto:13harpxmusic@gmail.com" method="post" enctype="text/plain">
+            <label>
+              Name
+              <input name="name" type="text" autocomplete="name" required />
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" autocomplete="email" required />
+            </label>
+            <label>
+              Project Type
+              <select name="project">
+                <option>Full Production Package</option>
+                <option>Beat Production</option>
+                <option>Mixing & Mastering</option>
+                <option>Vocal Engineering</option>
+                <option>Sound Design</option>
+              </select>
+            </label>
+            <label>
+              Budget Range
+              <select name="budget">
+                <option>Need a quote</option>
+                <option>Under $100</option>
+                <option>$100 - $250</option>
+                <option>$250 - $500</option>
+                <option>$500+</option>
+              </select>
+            </label>
+            <label>
+              Deadline
+              <input name="deadline" type="text" placeholder="Example: 2 weeks, ASAP, release date" />
+            </label>
+            <label>
+              Vision
+              <textarea name="message" rows="5" placeholder="Tell me the genre, references, deadline, and release goal."></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send Inquiry</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <nav class="mobile-social" aria-label="Mobile social links">
+      <a href="https://www.instagram.com/13harpxmusic?igsh=NnF3bWo3M2wwNWli" aria-label="Instagram"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17" cy="7" r="1"></circle></svg></a>
+      <a href="https://www.tiktok.com/@13harpxmusic?_r=1&_t=ZS-968Q9ELNWQm" aria-label="TikTok"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.4a4.1 4.1 0 1 1-3.5-4.1"></path><path d="M14 4c1.1 3.2 3 5 6 5"></path></svg></a>
+      <a href="https://soundcloud.com/13harpxmusic" aria-label="SoundCloud"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15.5h2"></path><path d="M7 13.5v4"></path><path d="M10 10.5v7"></path><path d="M13 8.5v9"></path><path d="M13 17.5h6a3 3 0 0 0 0-6 5.5 5.5 0 0 0-10-2"></path></svg></a>
+      <a href="https://youtube.com/@13harpxmusic?si=QoRQM08M5pbrubLG" aria-label="YouTube"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4"></rect><path d="m10 9 6 3-6 3z"></path></svg></a>
+    </nav>
+
+    <footer>
+      <span>13HARPXMUSIC</span>
+      <span>Producer | Audio Engineer | Sound Designer</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
